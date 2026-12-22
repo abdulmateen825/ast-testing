@@ -27,4 +27,4 @@ Use `npm run cy:open` to open Cypress interactively. The specs are in `cypress/e
 
 ## Part C - DVWA
 
-Only the supplied High-security configuration screenshot is included under `part-c/evidence/`. The local DVWA report is excluded because it contains operational input/result details. Use DVWA only in an isolated, authorized lab, and do not publish payloads, extracted account data, hashes, or cracking results.
+The sanitized report in `part-c/DVWA_Lab_Report_Sanitized.docx` answers the conceptual questions and includes the supplied screenshots with sensitive input/result panels redacted. The original unredacted report remains excluded. Use DVWA only in an isolated, authorized lab, and do not publish payloads, extracted account data, hashes, or cracking results.
