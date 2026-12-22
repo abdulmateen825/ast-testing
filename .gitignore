@@ -1,0 +1,9 @@
+**/target/
+**/node_modules/
+**/cypress/videos/
+**/cypress/downloads/
+
+# Personal presentation notes and temporary Word lock files
+part-c/Task-C-Presentation-Notes.md
+part-c/DVWA_Lab_Report.docx
+~$*.docx
