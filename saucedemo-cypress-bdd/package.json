@@ -1,0 +1,16 @@
+{
+  "name": "saucedemo-cypress-assignment",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cypress end-to-end tests for the SauceDemo shopping app",
+  "scripts": {
+    "test:e2e": "cypress run",
+    "cy:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^14.5.4"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
